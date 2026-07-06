@@ -21,7 +21,10 @@ RUN npm install
 COPY . .
 
 # Add wait script
-ADD https://github.com/ufoscout/docker-compose-wait/releases/download/2.9.0/wait /wait
+#ADD https://github.com/ufoscout/docker-compose-wait/releases/download/2.9.0/wait /wait
+#RUN chmod +x /wait
+
+ADD https://github.com/ufoscout/docker-compose-wait/releases/download/2.12.1/wait_aarch64 /wait
 RUN chmod +x /wait
 
 # Expose ports
